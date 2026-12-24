@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "greentree-village",
+  "description": "Claude Code plugins for people who live in Greentree Village, Burnaby.",
+  "owner": {
+    "name": "Greentree Atlas",
+    "email": "hello@greentree-atlas.ca",
+    "url": "https://greentree-atlas.ca"
+  },
+  "plugins": [
+    {
+      "name": "greentree-atlas",
+      "source": "./plugins/greentree-atlas",
+      "description": "Answers questions about Greentree Village in Burnaby from greentree-atlas.ca: which strata or area an address is in, its City zoning, the resident guide, and City rule summaries. Read-only, no sign-in."
+    }
+  ]
+}

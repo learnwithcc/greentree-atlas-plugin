@@ -1,0 +1,27 @@
+{
+  "name": "greentree-atlas",
+  "displayName": "Greentree Atlas",
+  "version": "0.1.0",
+  "description": "Answers questions about Greentree Village in Burnaby from greentree-atlas.ca: which strata or area an address is in, its City zoning, the resident guide, and City rule summaries. Read-only, no sign-in.",
+  "author": {
+    "name": "Greentree Atlas",
+    "email": "hello@greentree-atlas.ca",
+    "url": "https://greentree-atlas.ca"
+  },
+  "homepage": "https://greentree-atlas.ca/claude",
+  "privacyPolicyUrl": "https://greentree-atlas.ca/privacy",
+  "license": "MIT",
+  "keywords": [
+    "greentree-village",
+    "burnaby",
+    "strata",
+    "zoning",
+    "bylaws"
+  ],
+  "mcpServers": {
+    "greentree-atlas": {
+      "type": "http",
+      "url": "https://greentree-atlas.ca/mcp"
+    }
+  }
+}
